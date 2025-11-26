@@ -1,0 +1,453 @@
+:root{
+  --brand: #000;     
+  --accent:#1a4e30;     
+  --charcoal:#2B2B2B;
+  --text:#2B2B2B;
+  --muted:#a52b22;
+  --bg:#F7F8FA;
+  --white:#fff;
+  --line:#e5e7eb;
+}
+
+
+html {
+  font-size: 15px; /* smaller base size */
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--bg);
+}
+
+/* Headings */
+h1, h2, h3, h4 {
+  font-family: 'Work Sans', sans-serif;
+}
+
+/* Scale down heading sizes */
+h1, .h1 { font-size: 1.9rem; font-weight: 700; }
+h2, .h2 { font-size: 1.5rem; font-weight: 600; }
+h3, .h3 { font-size: 1.25rem; font-weight: 600; }
+p, .text-muted, .nav-link, .btn, .form-label {
+  font-size: 0.95rem;
+}
+
+/* Base */
+html,body{height:100%; background:var(--bg); color:var(--text);}
+body{font-family:'Inter', 'Open Sans', system-ui, -apple-system, sans-serif;}
+h1,h2,h3{font-family:'Poppins', system-ui, sans-serif; font-weight:700;}
+
+/* ===== NAVBAR (no green hover) ===== */
+.navbar{ background:var(--white); box-shadow:0 2px 8px rgba(0,0,0,.05); }
+.navbar-brand{ font-weight:700; color:var(--charcoal); display:flex; align-items:center; gap:.5rem; text-decoration:none; }
+.navbar-brand img{ height:36px; width:auto; }
+.nav-link{ color:var(--charcoal); border-radius:8px; padding:.5rem .75rem; transition:color .2s ease; }
+.nav-link:hover,.nav-link:focus,.nav-link.router-link-active{ color:#000; text-decoration:underline; background:transparent; }
+
+/* Buttons — colored = white text; minimal “link” variant for subtle CTAs */
+.btn-brand{ background:var(--brand); color:#fff; border:none; border-radius:12px; padding:.6rem 1rem; font-weight:700; }
+.btn-brand:hover{ filter:brightness(.95); }
+.btn-darksolid{ background:#111; color:#fff; border:none; border-radius:12px; padding:.6rem 1rem; font-weight:700; }
+.btn-text{ background:transparent; border:none; color:var(--charcoal); font-weight:600; padding:.4rem .6rem; }
+.btn-text:hover{ text-decoration:underline; }
+
+/* Cards & sections */
+.card{ border:none; border-radius:16px; background:var(--white); box-shadow:0 8px 24px rgba(0,0,0,.06); }
+.section{ padding:3rem 0; }
+
+/* Listing grid */
+.listing-card .card-img-top{ height:168px; object-fit:cover; border-top-left-radius:16px; border-top-right-radius:16px; }
+
+/* Search bar (Browse top section) */
+.search-bar{ background:linear-gradient(180deg, rgba(46,139,87,.08), transparent); border:1px solid #e9ecef; border-radius:16px; padding:1rem; }
+
+/* Chat bubbles (kept) */
+.msg{ max-width:70%; padding:.6rem .9rem; border-radius:12px; }
+.msg.sent{ margin-left:auto; background:var(--brand-2); color:#000; }
+.msg.recv{ margin-right:auto; background:#EFEFEF; }
+
+/* Footer (remove ticks; use chevrons or plain links) */
+.footer{ background:#0b0b0b; color:#fff; }
+.footer a{ color:#fff; text-decoration:none; }
+.footer a:hover{ text-decoration:underline; }
+
+html,body{height:100%; background:var(--bg); color:var(--text);}
+body{font-family:'Inter', system-ui, -apple-system, Segoe UI, Roboto, sans-serif; font-weight:400;}
+h1,h2,h3,.h1,.h2,.h3{font-family:'Source Sans 3', system-ui, sans-serif; font-weight:700; color:var(--charcoal);}
+
+/* ========== NAVBAR ========== */
+.navbar{ background:var(--white); box-shadow:0 2px 8px rgba(0,0,0,.05); }
+.navbar-brand{ font-weight:700; color:var(--charcoal); display:flex; align-items:center; gap:.5rem; text-decoration:none; }
+.navbar-brand img{ height:34px; width:auto; }
+.nav-link{ color:var(--charcoal); border-radius:8px; padding:.5rem .75rem; }
+.nav-link:hover,.nav-link:focus,.nav-link.router-link-active{ color:#000; text-decoration:underline; background:transparent; }
+
+/* ========== BUTTONS ========== */
+/* Both solid buttons use white text */
+.btn-brand{ background:var(--brand); color:#fff; border:none; border-radius:9999px; padding:.6rem 1rem; font-weight:600; }
+.btn-brand:hover{ filter:brightness(.95); }
+.btn-accent{ background:var(--accent); color:#fff; border:none; border-radius:12px; padding:.6rem 1rem; font-weight:600; }
+.btn-accent:hover{ filter:brightness(.95); }
+
+.btn-text{ background:transparent; border:none; color:var(--charcoal); font-weight:600; padding:.4rem .6rem; }
+.btn-text:hover{ text-decoration:underline; }
+
+/* ========== SECTIONS & CARDS ========== */
+.section{ padding:3rem 0; }
+.card{ border:none; border-radius:16px; background:var(--white); box-shadow:0 8px 24px rgba(0,0,0,.06); }
+
+/* ========== SEARCH BAR (Browse top) ========== */
+.search-bar{ background:var(--white); border:1px solid var(--line); border-radius:16px; padding:1rem; }
+
+/* ========== JOB LIST (no big images) ========== */
+/* Professional “job board” rows */
+.job-list{ border:1px solid var(--line); border-radius:14px; overflow:hidden; background:var(--white); }
+.job-row{ display:flex; gap:1rem; padding:1rem 1.25rem; border-bottom:1px solid var(--line); align-items:center; }
+.job-row:last-child{ border-bottom:none; }
+.job-left{ flex:1; min-width:0; }
+.job-title{ font-weight:600; line-height:1.3; margin:0 0 .25rem; color:var(--charcoal); }
+.job-meta{ display:flex; flex-wrap:wrap; gap:.6rem 1rem; color:var(--muted); font-size:.92rem; }
+.job-meta .dot{ width:4px; height:4px; background:var(--muted); border-radius:50%; align-self:center; }
+.badge-type{ background:#eef6f0; color:#0f5132; border:1px solid #cfe7d7; border-radius:8px; padding:.1rem .5rem; font-weight:600; }
+.badge-remote{ background:#e8edff; color:#1e3a8a; border:1px solid #c9d3ff; border-radius:8px; padding:.1rem .5rem; font-weight:600; }
+
+.job-actions{ display:flex; gap:.5rem; flex-wrap:wrap; }
+.job-actions .btn{ min-width:110px; }
+
+/* ========== AUTH PAGES (login/signup) ========== */
+.auth-card{ max-width:560px; margin:0 auto; }
+.auth-card .form-control-lg{ border-radius:12px; }
+
+/* ========== FOOTER (simple links) ========== */
+.footer{ background:#0b0b0b; color:#fff; }
+.footer a{ color:#fff; text-decoration:none; }
+.footer a:hover{ text-decoration:underline; }
+
+.navbar-brand span {
+  font-size: 1.1rem; /* smaller brand text */
+}
+
+.nav-link {
+  font-size: 0.93rem;
+}
+
+.btn {
+  font-size: 0.92rem;
+  letter-spacing: 0.3px;
+}
+
+.card p, .card li {
+  font-size: 0.94rem;
+}
+
+.footer {
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+/* ===== Links & Buttons: no underline ===== */
+a, .nav-link, .btn, .btn-text {
+  text-decoration: none !important;
+}
+.nav-link:hover, .nav-link:focus, .btn-text:hover {
+  text-decoration: none !important; /* remove underline on hover */
+}
+
+/* ===== Buttons: make them very rounded (pill) ===== */
+
+/* Subtle size & weight for buttons */
+.btn, .btn-brand, .btn-accent, .btn-darksolid {
+  font-size: 0.93rem;
+  font-weight: 600;
+  padding: .65rem 1.15rem;
+  letter-spacing: .2px;
+  border-radius: 9999px;
+}
+
+/* Keep your color styles */
+.btn-brand { background: var(--brand); color: #fff; border: none; }
+.btn-accent { background: var(--accent); color: #fff; border: none; }
+.btn-darksolid { background: #111; color: #fff; border: none; }
+
+/* ===== Listings: card rows (no images), cleaner spacing ===== */
+.job-list {
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--white);
+  overflow: hidden;
+}
+.job-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid var(--line);
+  align-items: center;
+}
+.job-row:last-child { border-bottom: none; }
+
+.job-title {
+  font-weight: 600;
+  font-size: 1.02rem;
+  margin: 0 0 .35rem;
+  color: var(--charcoal);
+}
+
+.job-meta {
+  display: flex; flex-wrap: wrap; gap: .6rem 1rem;
+  color: var(--muted); font-size: .92rem;
+}
+
+/* badges */
+.badge-type {
+  background: #eef6f0; color: #0f5132; border: 1px solid #cfe7d7;
+  border-radius: 9999px; padding: .15rem .6rem; font-weight: 600;
+}
+.badge-remote {
+  background: #e8edff; color: #1e3a8a; border: 1px solid #c9d3ff;
+  border-radius: 9999px; padding: .15rem .6rem; font-weight: 600;
+}
+
+.job-actions {
+  display: flex; gap: .5rem; flex-wrap: wrap;
+}
+.job-actions .btn { min-width: 120px; }
+
+/* Smaller on mobile */
+@media (max-width: 768px) {
+  .job-row { grid-template-columns: 1fr; }
+  .job-actions { justify-content: start; }
+}
+/* HERO container (keep your existing .hero background if you have it) */
+.hero { padding: 4rem 0 3.25rem; }
+
+/* Grey strip behind headline */
+.hero-headline {
+  display: inline-block;
+  background: #F2F2F2;
+  border: 1px solid #e6e6e6;
+  border-radius: 16px;
+  padding: 1rem 1.25rem;
+}
+.hero .lead { color: #555; font-size: 1rem; }
+
+/* ===== Grey hero section (full-width top area) ===== */
+:root{
+  /* pick one you like; #E9ECEF is a nice "darker light grey" */
+  --hero-grey: #E9ECEF;
+}
+
+/* Make the entire hero area grey (not just the headline) */
+.hero {
+  background: var(--hero-grey);
+  border-bottom: 1px solid #dfe3e6;
+  padding: 3.5rem 0 3rem;
+}
+
+/* Headline block (no extra box since the whole section is grey now) */
+.hero .display-6 {
+  margin-bottom: .35rem;
+}
+.hero .lead {
+  color: #4b5563; /* darker muted */
+  font-size: 0.95rem; /* match site scale */
+}
+
+/* Buttons below headline: pill shape (keep brand/accent) */
+.hero .btn-brand,
+.hero .btn-accent {
+  border-radius: 9999px !important;
+}
+
+/* ===== Inputs: consistent font size across forms (no huge LG inputs) ===== */
+.form-control,
+.form-select {
+  font-size: 0.95rem;
+  border-radius: 11px;
+}
+
+
+/* If you kept any -lg controls, force same size as normal */
+.form-control-lg,
+.form-select-lg {
+  font-size: 0.95rem !important;
+  padding: .6rem .9rem !important;
+  border-radius: 12px !important;
+}
+
+/* ===== Job list buttons: make Contact explicitly blue (accent) ===== */
+.job-actions .btn-accent {
+  background: black;
+  color: #fff;
+}
+
+/* ===== HERO AS IMAGE ===== */
+.hero {
+  position: relative;
+  padding: 8rem 0 3.5rem;
+  border-bottom: 1px solid rgba(255,255,255,.08);
+}
+
+.hero--image {
+  /* update the path to your actual image */
+  background: url('/src/assets/hero-bg.jpg') center/cover no-repeat;
+}
+
+/* dark gradient overlay so text reads well */
+.hero__overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(0,0,0,.45), rgba(0,0,0,.35));
+}
+
+.hero__content {
+  position: relative; z-index: 2;
+}
+
+.hero .btn-brand, .hero .btn-accent {
+  border-radius: 9px;
+}
+
+/* === HERO buttons & text === */
+.hero .btn-white {
+  background:#fff; color:#000; border:none;
+  border-radius:9999px; padding:.65rem 1.15rem; font-weight:600;
+}
+.hero .btn-white:hover { filter:brightness(.96); }
+.hero .lead { color: rgba(255,255,255,0.92); } /* more visible white */
+
+/* Footer subscribe button (green with white text) */
+.footer .btn-subscribe {
+  background: var(--accent, #1a4e30); color:#fff; border:none;
+  border-radius:9999px; padding:.6rem 1rem; font-weight:600;
+}
+.footer .btn-subscribe:hover { filter:brightness(.95); }
+
+/* “View more” as a clean link (no button look) */
+.link-action {
+  color: var(--accent); font-weight:600; text-decoration: underline;
+  padding: .25rem 0; border:0; background:transparent;
+}
+.link-action:hover { text-decoration: underline; opacity:.85; }
+
+/* Show only 3 stats, aligned under each feature card */
+.features-grid { display:grid; gap:1rem; }
+@media (min-width: 768px){ .features-grid { grid-template-columns: repeat(3,1fr);} }
+.feature-card { background: var(--white); border:1px solid var(--line); border-radius:16px; padding:1rem; }
+.feature-stat { margin-top:.75rem; font-weight:600; color:var(--charcoal); }
+
+/* Make page margins smaller (content closer to edges) */
+.container, .container-lg, .container-xl, .container-xxl {
+  max-width: 1200px; /* wider than default */
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+/* Consistent form styling (apply to Post Job, Login, Signup, Contact) */
+.form-card { background: var(--white); border:1px solid var(--line); border-radius:20px; box-shadow:0 8px 24px rgba(0,0,0,.05); padding:1.25rem; }
+.form-control, .form-select { border-radius:100px; font-size:.95rem; }
+.form-section-title { font-size:1.1rem; font-weight:600; margin:.25rem 0 1rem; }
+
+/* Map placeholder block */
+.map-placeholder {
+  background:#e9ecef; border:1px solid #dfe3e6; border-radius:16px;
+  height: 260px; display:flex; align-items:center; justify-content:center;
+  color:#6b7280; font-weight:600;
+}
+
+/* Make the Subscribe button green with white text */
+.footer .btn.btn-brand {
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.footer .btn.btn-brand:hover {
+  filter: brightness(0.9);
+  transform: translateY(-1px);
+}
+
+/* Inline action links for listings */
+.link-inline {
+  font-weight: 700;                 /* bold */
+  text-decoration: none;            /* no underline by default */
+  border: 0;
+  background: transparent;
+  padding: .2rem 0;
+}
+
+.link-inline:hover,
+.link-inline:focus {
+  text-decoration: underline;       /* professional hover */
+}
+
+/* Specific colours */
+.link-viewmore { color: #111; }     /* black */
+.link-contact { color: var(--brand); } /* your green */
+
+.footer {
+  background: #000; /* black footer */
+  color: #fff;
+}
+
+.footer-title {
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 0.5px;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.footer-text {
+  color: #ccc;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.footer-links a {
+  color: #ddd;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: var(--green); /* your brand green */
+  text-decoration: underline;
+}
+
+.footer-input {
+  border-radius: 200px;
+}
+
+.btn-subscribe {
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.btn-subscribe:hover {
+  filter: brightness(0.9);
+  transform: translateY(-1px);
+}
+
+/* Inline action links */
+.link-inline {
+  font-weight: 700;                 /* bold */
+  text-decoration: none;            /* no underline default */
+  background: transparent;
+  border: 0;
+  padding: .2rem 0;
+}
+.link-inline:hover,
+.link-inline:focus { text-decoration: underline; }
+
+/* Specific colours */
+.link-viewmore { color: #111; }            /* black */
+.link-contact  { color: var(--brand); }    /* your green */
